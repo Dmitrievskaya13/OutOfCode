@@ -1,0 +1,16 @@
+# Visual Studio and build results
+.vs/
+obj/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.dll
+*.zip
+# Local progress
+*.sav

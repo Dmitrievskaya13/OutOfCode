@@ -1,0 +1,21 @@
+{
+  "tool": "image_gen.imagegen",
+  "prompts": [
+    {
+      "name": "liftOpenPrompt",
+      "prompt": "Use case stylized-concept. OUT OF CODE game cinematic asset, scientific retrofuturist elevator INTERIOR viewed from inside cabin facing its FRONT OPEN DOORWAY. Wide landscape 16:10. Beautiful detailed painterly 3D game art, not photo not pixel art, original ivory enamel, petrol teal and brushed chrome, burgundy accent strips, warm ceiling fixtures and soft cool floor indicators. Door aperture centered x20% to 80%, y10% to82%, both metal door leaves fully retracted. Through doorway visible scientific pump hall landing with clean cream machinery and pipes, no greenery. Inside elevator foreground metal floor and right wall handrail, clear lower-right floor area for small robot sprite added by game. Plausible coherent large elevator cabin, elegant rounded doorway frame, no text no UI no people no robot. The camera is already INSIDE elevator, doors will close in animation. Even natural perspective, moody but readable lighting."
+    },
+    {
+      "name": "liftClosedPrompt",
+      "prompt": "Edit this exact image only by CLOSING the elevator doors. The doorway currently open to pump hall must now be completely shut by two matching brushed champagne steel sliding door leaves meeting at a clean vertical seam in the center of the doorway. Curved ivory/chrome frame stays exactly in place. Preserve the entire elevator interior, camera position, image size, all lights, handrail, metal floor, colors and shadows outside the doorway exactly unchanged. No robot no person no lettering. Door panels should be believable premium retrofuturist industrial metal with subtle vertical grooves. No glimpse of hall through the shut doors."
+    },
+    {
+      "name": "pipeDryPrompt",
+      "prompt": "Use case stylized-concept. OUT OF CODE cinematic game asset of an UNDERGROUND CITY WATER MAIN, detailed stylized painterly 3D scientific retrofuturism not photo not pixels. Wide landscape 16:10. Large horizontal pipeline from LEFT edge to RIGHT edge across the middle of the image. Three broad reinforced glass INSPECTION SECTIONS evenly spaced at x25%,50%,75%, interiors EMPTY and DRY, clear curved glass with steel ribs, pipe must have continuous bore and realistic flanges. Pipeline occupies y35% to75%, huge cylindrical blue gray steel, burgundy valve housings and cream supports. Behind it a beautiful dim underground utility gallery with scientific city architecture glimpsed in upper distance, warm amber lamps, original elegant space-age design, no rust. Low cinematic side angle so tube interiors clearly visible through inspection sections. Precise practical machinery, empty pipe interior dark but readable. No water yet, game will animate filling this same pipeline. No text no UI no people no robots."
+    },
+    {
+      "name": "pipeFullPrompt",
+      "prompt": "Edit ONLY the interiors of all three GLASS INSPECTION SECTIONS in this exact city water pipeline. They now contain strongly moving clean blue-green WATER flowing left to right, with convincing churning wave fronts, bright small air bubbles, fluid caustic highlights and surface turbulence filling most of each inspection tube. Keep the pipe engineering physically plausible, water confined to tube interiors. Preserve camera, image size, all outer metal pipes, flanges, valve handwheels, supports, lamps and background city architecture exactly unchanged. No other changes. Not a diagram, no text no HUD."
+    }
+  ]
+}

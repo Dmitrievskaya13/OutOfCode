@@ -1,0 +1,49 @@
+{
+  "tool": "built-in imagegen",
+  "assets": [
+    "supply-open.png",
+    "filter-close.png",
+    "service-hatch.png",
+    "reach-hand.png",
+    "fallen-crate.png",
+    "engineers-recording.png",
+    "supply-empty.png",
+    "filter-empty.png"
+  ],
+  "prompts": [
+    {
+      "key": "refinePrompts",
+      "prompt": [
+        "Use case stylized-concept. OUT OF CODE retrofuturist scientific water facility game asset, detailed stylized painterly 3D art not pixel art not photograph. Large close-up of OPEN maintenance supply cabinet interior, landscape 3:2, frontal slight natural perspective, fills canvas. Ivory enamel frame, teal steel back and shelves, brushed steel fasteners, warm overhead cabinet lamp. LEFT shelf contains a clearly visible SINGLE clean cylindrical fine wire-mesh filter insert with round chrome end caps, occupying left quarter of cabinet interior. RIGHT lower shelf contains one compact burgundy repair module in a metal case. Other shelves have neatly folded cloth, small spare seals, toolboxes and blank inventory cards. Realistic coherent industrial objects and lighting, clean maintained, subtle wear no rust. Important: two main items separated widely, game overlays click areas and removes picked objects with dark shelf masks. No text, no HUD, no people, no hand. Beautiful consistent science retrofuturist visual design."
+      ]
+    },
+    {
+      "key": "filterPrompt",
+      "prompt": "Use case stylized-concept. OUT OF CODE game asset, close-up industrial filtration service assembly, landscape 3:2. Detailed beautiful stylized painterly 3D game art inspired by original clean Soviet space-age scientific retrofuturism, not photograph not pixels. Straight-on close view of polished steel vertical FILTER HOUSING with bolted lid and round inspection window, ivory enamel body, petrol teal wall behind, burgundy inlet/outlet pipes. On RIGHT side a large realistic burgundy steel isolation HANDWHEEL with 5 chrome spokes fixed on valve stem, and analog PRESSURE GAUGE with needle and no numbers, safety latches and hinged protective lid visible. A separate cylindrical fine-mesh filter insert in its cavity visible through front service window on LEFT half. Plausible serviceable construction, gaskets, screws, couplings, drain fitting, clean no rust. Warm task light from above, coherent shadows, no UI no letters no text no human hands. Clear focus on service housing and actual mechanical handwheel."
+    },
+    {
+      "key": "hatchPrompt",
+      "prompt": "Use case stylized-concept. OUT OF CODE game closeup asset, open service access hatch in original scientific retrofuturistic water facility, stylized highly detailed painterly 3D game art, not photograph not pixels. Landscape 3:2 image. Foreground thick IVORY ENAMEL HATCH FRAME and STEEL PROTECTIVE GRATE with spaced vertical bars in front of a narrow maintenance passage, strong believable perspective depth. Behind grate at far rear, a small intact orange and charcoal electronic CONTROL CARTRIDGE firmly LOCKED IN A METAL SERVICE CRADLE on rails, not loose on floor, tiny amber indicator light, connectors visible. Cartridge is truly out of reach about two metres behind foreground grate. At bottom the passage floor rails allow a small service robot to pass via adjacent lower access when opened; no robot visible. Burgundy pipes, cool gray brushed steel, petrol teal panels, plausible engineering, restrained warm task light and shadows, clean maintained no rust. No human hand, no text no UI."
+    },
+    {
+      "key": "handPrompt",
+      "prompt": "Use case stylized-concept. Transparent-background production game sprite. An anatomically correct HUMAN RIGHT HAND and FOREARM reaching forward with open slightly spread fingers toward a vertical grille, first-person perspective from behind wrist, back of hand visible, five natural fingers with correct joints and proportions. Adult technician wearing a fitted dark gray technical work sleeve with ivory cuff and thin dark work glove with plausible leather stitching, elegant scientific retrofuturist game costume. Arm enters from LOWER RIGHT EDGE and extends diagonally up-left; fingertips point toward upper-left. Single isolated hand and forearm only, entire fingers inside canvas, no extra limbs no object no bars no text. Detailed stylized painterly 3D video game art, not photo not pixels, warm side light and soft shadows, true transparent alpha outside sleeve and hand. Landscape 3:2."
+    },
+    {
+      "key": "boxPrompt",
+      "prompt": "Use case stylized-concept. Transparent-background production game sprite: ONE large fallen industrial cardboard shipping BOX, three-quarter front view, slightly crumpled corner and bent partially opened bottom flap, a wide low rectangular box big enough to cover a small wheeled repair robot, but NO robot in this image. Thick kraft cardboard with a dark burgundy blank shipping stripe, fabric tape, realistic folds, cardboard fibers, original clean retrofuturist laboratory supply aesthetic. Lid closed, box tipped slightly crooked on its lower edge as if it fell from shelf, small dark gap under lower right edge where robot eye could be placed by game. Detailed stylized painterly 3D game art not photograph not pixel art. Soft warm task lighting, no ground no background no text no symbols no hands. Whole box inside canvas with truly transparent alpha outside. Landscape 3:2."
+    },
+    {
+      "key": "engineersPrompt",
+      "prompt": "Use case stylized-concept. OUT OF CODE game archival CCTV still, monochrome black and white, low resolution analog surveillance feed of two maintenance engineers discussing a malfunction inside a scientific retrofuturist WATER FACILITY service corridor. One middle-aged male engineer in gray technician overalls is pointing toward a large pipe valve control cabinet; a female engineer in practical work overalls holds a clipboard and looks at the cabinet. Natural believable anatomy and workplace gestures, nobody looking at camera. Camera mounted high in corner looking down, corridor has curved ivory steel panels, round pipes, valve drive, scientific equipment. Original stylized painterly 3D game art, not photo not pixels. Authentic grayscale contrast, analog grain, scanlines, slight lens distortion, surveillance recording atmosphere. No overlaid writing, no subtitles no timestamps no HUD no watermark; game supplies text. Landscape 3:2."
+    },
+    {
+      "key": "emptySupplyPrompt",
+      "prompt": "Edit only the two collectible objects: remove the tall cylindrical wire-mesh filter insert from the left compartment, and remove the burgundy repair module from the bottom-right compartment. Fill their former places with the same natural empty dark teal shelf interior, with believable lighting and surfaces. Keep everything else exactly unchanged, including cabinet frame, dimensions, light, all other objects and camera angle. No text, no new objects."
+    },
+    {
+      "key": "emptyFilterPrompt",
+      "prompt": "Edit only the filter service window and its contents: remove the cylindrical wire-mesh filter insert from inside the left central oval service cavity, and show the same empty dark metallic service cavity with its rails and bottom seat. Leave an open-service appearance, but preserve the outer oval frame, all housing, handwheel, gauge, pipes, image dimensions and camera position exactly. No new objects, no text. Everything else unchanged."
+    }
+  ]
+}
