@@ -43,13 +43,29 @@ class Interactable : public Entity {
 };
 // Описываем интерфейс или устройство типа. Данные отвечают за состояние объекта, методы — за действия; virtual/override позволяют обращаться к разным наследникам через общий интерфейс.
 // Подготавливаем значения для следующей операции. int применяют для целых индексов и счётчиков, float/double — для координат и времени; const запрещает случайное изменение.
-class Device final : public Interactable {
+class Device : public Interactable {
   public:
     int kind;
     Device(sf::Vector2f p, std::string n, int k) : Interactable(p, std::move(n)), kind(k) {}
     // Описываем интерфейс или устройство типа. Данные отвечают за состояние объекта, методы — за действия; virtual/override позволяют обращаться к разным наследникам через общий интерфейс.
     // Подготавливаем значения для следующей операции. int применяют для целых индексов и счётчиков, float/double — для координат и времени; const запрещает случайное изменение.
     void draw(Game &) const override;
+    void interact(Game &) override;
+};
+// Конкретные устройства сохраняют общий интерфейс Device и прежние коды действий.
+class ElectricalPanel final : public Device {
+public:
+    ElectricalPanel(sf::Vector2f p, std::string n) : Device(p, std::move(n), 1) {}
+    void interact(Game &) override;
+};
+class RadioReceiver final : public Device {
+public:
+    RadioReceiver(sf::Vector2f p, std::string n) : Device(p, std::move(n), 5) {}
+    void interact(Game &) override;
+};
+class ProgramTerminal final : public Device {
+public:
+    ProgramTerminal(sf::Vector2f p, std::string n) : Device(p, std::move(n), 2) {}
     void interact(Game &) override;
 };
 class Collectible final : public Interactable {
@@ -60,6 +76,15 @@ class Collectible final : public Interactable {
     Collectible(sf::Vector2f p, std::string n, bool s) : Interactable(p, std::move(n)), secret(s) {}
     // Описываем интерфейс или устройство типа. Данные отвечают за состояние объекта, методы — за действия; virtual/override позволяют обращаться к разным наследникам через общий интерфейс.
     // Подготавливаем значения для следующей операции. int применяют для целых индексов и счётчиков, float/double — для координат и времени; const запрещает случайное изменение.
+    void draw(Game &) const override;
+    void interact(Game &) override;
+};
+// Readable — читаемый документ: третий конкретный наследник Interactable.
+// Иерархия: Entity (уровень 1) -> Interactable (2) -> Device/Collectible/Readable (3).
+class Readable final : public Interactable {
+  public:
+    // Координаты и название передаются общему предку; отдельной копии этих полей нет.
+    Readable(sf::Vector2f p, std::string n) : Interactable(p, std::move(n)) {}
     void draw(Game &) const override;
     void interact(Game &) override;
 };
@@ -87,6 +112,19 @@ class ProgramEditor {
 // Отрисовка, логика воды/биосферы/связи вынесены в отдельные .cpp/.hpp файлы,
 // чтобы этот класс не превращался в одну неразборчивую программу.
 class Game {
+    // Один планшет принадлежит игре и переживает смену комнат. Номер выбранного
+    // корпуса нужен лишь до закрытия карты. Прогресс берём из состояния глав.
+    struct Atlas {
+        int selected = 0;
+        int online = 0;
+        int tab = 0;
+        bool available = false;
+    } atlas;
+    bool atlasReady() const;
+    void toggleAtlas();
+    void atlasOverlay();
+    void atlasMap(float x, float y, float scale, float pulse, bool interactive);
+    void atlasRecords();
     int chapter = 1;
     WaterRuntime water;
     BioRuntime bio;
